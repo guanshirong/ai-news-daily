@@ -1,7 +1,171 @@
 // 🤖 自动生成 — 请勿手动编辑
-// 最后更新: 2026-11-30T07:56:53.993Z
+// 最后更新: 2026-12-01T15:52:14.754Z
 // 每天 8:00 AM (北京时间) GitHub Actions 自动运行
 const REPORTS = [
+  {
+    "date": "2026-12-01",
+    "generated": "2026-12-01T15:52:14.754Z",
+    "queryDate": "2026-11-30",
+    "summary": "AI巨头竞相呼吁监管，同时加速产品与算力布局",
+    "headlines": [
+      {
+        "title": "Anthropic推迟下一代模型训练，CEO呼吁立法为AI前沿设限",
+        "summary": "Anthropic将下一代模型的预训练推迟六周，以应对安全与“自我改进”担忧，并引入14天等待期作为“限速”机制。CEO Dario Amodei同时发布长文，提议立法对前沿AI实施“速度限制”，但批评者指出公司游说与泄露草案存在矛盾。",
+        "importance": "high",
+        "sources": [
+          "TechCrunch AI",
+          "The Verge AI",
+          "Ars Technica"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+          "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+        ],
+        "credibility": 5,
+        "category": "政策监管"
+      },
+      {
+        "title": "OpenAI呼应Anthropic放缓AI呼吁，但未提政府角色",
+        "summary": "在Amodei提出立法放缓AI数小时后，OpenAI的Sam Altman与Greg Brockman也呼吁对超级智能设限，但未提出政府角色或执行机制。此举被视为OpenAI在监管立场上向Anthropic靠拢，但细节缺失引发质疑。",
+        "importance": "high",
+        "sources": [
+          "TechCrunch AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+        ],
+        "credibility": 5,
+        "category": "政策监管"
+      },
+      {
+        "title": "Nvidia加强芯片出口管控，新设合规岗位并强化追踪",
+        "summary": "Nvidia CEO黄仁勋宣布将“增强”合规、培训与运营流程，以防止受限国家获取先进AI芯片，并新设首席合规官、首席安全官等三个职位。此前有报道称Nvidia服务器经台湾技嘉流向中国，技嘉称原发货至马来西亚客户。",
+        "importance": "high",
+        "sources": [
+          "TechCrunch AI",
+          "The Verge AI",
+          "Ars Technica"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+          "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+          "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/"
+        ],
+        "credibility": 5,
+        "category": "政策监管"
+      },
+      {
+        "title": "亚马逊推出AI原生办公套件Quick，挑战微软与谷歌",
+        "summary": "AWS发布Quick Docs、Quick Sheets和Quick Slides，内置名为Quick的AI代理，可主动编辑文档、表格和幻灯片，并拥有独立光标。这是亚马逊再次进军生产力软件，直接对标Microsoft 365和Google Workspace。",
+        "importance": "high",
+        "sources": [
+          "TechCrunch AI",
+          "The Verge AI",
+          "Ars Technica",
+          "ZDNet AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+          "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+          "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+          "https://www.zdnet.com/tech/aws-quick-agentic-ai-microsoft-office-rival/"
+        ],
+        "credibility": 5,
+        "category": "商业动态"
+      },
+      {
+        "title": "苹果与多家新闻出版商达成授权协议，提升Siri AI回答质量",
+        "summary": "苹果宣布与包括美联社、CNN、BBC在内的多家新闻出版商建立“商业合作伙伴关系”，使Siri AI能提供“准确、最新”的新闻信息。与其他AI公司因使用新闻内容面临诉讼不同，苹果选择授权合作路径。",
+        "importance": "medium",
+        "sources": [
+          "TechCrunch AI",
+          "The Verge AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+          "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+        ],
+        "credibility": 5,
+        "category": "商业动态"
+      },
+      {
+        "title": "OpenAI反诉苹果窃取商业机密，硬件竞争升级",
+        "summary": "苹果数月前起诉OpenAI窃取商业机密，OpenAI现已提起反诉，声称苹果通过一名前OpenAI员工获取机密信息。两家前合作伙伴在准备硬件领域竞争之际互相指控。",
+        "importance": "medium",
+        "sources": [
+          "The Verge AI",
+          "Ars Technica"
+        ],
+        "sourceUrls": [
+          "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+          "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/"
+        ],
+        "credibility": 5,
+        "category": "商业动态"
+      },
+      {
+        "title": "谷歌与Molecule.one利用AI发现新化学反应，指向“外星科学”",
+        "summary": "谷歌与Molecule.one合作，利用AI发现了一种具有商业相关性的化学反应，展示了自动化实验室在药物发现和材料科学等领域的颠覆潜力。该成果被视为AI驱动科学发现的重要里程碑。",
+        "importance": "medium",
+        "sources": [
+          "TechCrunch AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+        ],
+        "credibility": 5,
+        "category": "学术突破"
+      },
+      {
+        "title": "OpenAI最新模型破解历史谜团，引发未来警示",
+        "summary": "OpenAI最新模型识别出一本1808年匿名素描本背后的法国贵族身份，展示了AI在历史研究中的潜力。TechCrunch指出，这一能力也警示未来AI可能被用于去匿名化等敏感用途。",
+        "importance": "medium",
+        "sources": [
+          "TechCrunch AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
+        ],
+        "credibility": 5,
+        "category": "学术突破"
+      },
+      {
+        "title": "Anthropic称其AI未破解现行加密标准，但密码学恐慌蔓延",
+        "summary": "Anthropic软件工程师发布“密码学事件审查组”链接，引发AI界对某前沿实验室可能掌握因数分解突破的恐慌。Anthropic随后表示其AI并未破解现行加密标准，但事件凸显AI对密码学的潜在威胁。",
+        "importance": "medium",
+        "sources": [
+          "The Verge AI",
+          "MIT Technology Review"
+        ],
+        "sourceUrls": [
+          "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+          "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+        ],
+        "credibility": 4,
+        "category": "学术突破"
+      },
+      {
+        "title": "中国新出口规则可能限制美国获取机器人硬件",
+        "summary": "中国出台新的出口规则，可能阻碍美国公司获取机器人硬件，而特斯拉等美国企业仍严重依赖中国机器人供应链。此举被视为中美科技竞争向机器人领域延伸的信号。",
+        "importance": "medium",
+        "sources": [
+          "Ars Technica"
+        ],
+        "sourceUrls": [
+          "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
+        ],
+        "credibility": 5,
+        "category": "政策监管"
+      }
+    ],
+    "signals": [
+      "AI巨头集体转向“呼吁监管”：Anthropic与OpenAI同日发声要求为前沿AI设限，但具体执行机制缺失，监管话语权争夺加剧。",
+      "算力与硬件地缘政治持续升温：Nvidia强化出口合规、中国限制机器人硬件出口，AI供应链成为大国博弈焦点。",
+      "AI代理产品化加速：亚马逊Quick套件将AI代理嵌入办公场景，谷歌搜索拟转型AI代理，生产力工具竞争进入新阶段。"
+    ],
+    "sourceCount": 20
+  },
   {
     "date": "2026-11-30",
     "generated": "2026-11-30T07:56:53.993Z",
@@ -11264,159 +11428,5 @@ const REPORTS = [
       "多智能体系统安全风险引发关注，现有安全测试框架面临挑战。"
     ],
     "sourceCount": 13
-  },
-  {
-    "date": "2026-08-13",
-    "generated": "2026-08-13T02:39:16.077Z",
-    "queryDate": "2026-08-12",
-    "summary": "AI融资热潮持续，数据使用争议升温",
-    "headlines": [
-      {
-        "title": "AI编程公司Cognition据悉洽谈以400亿美元估值融资",
-        "summary": "Cognition在几个月前刚以260亿美元估值融资10亿美元，现又洽谈新一轮巨额融资，估值达400亿美元。这反映了资本市场对AI编程工具的高度热情。",
-        "importance": "high",
-        "sources": [
-          "TechCrunch AI"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/08/12/ai-coding-startup-cognition-reportedly-already-in-talks-to-raise-at-40b-valuation/"
-        ],
-        "credibility": 4,
-        "category": "资本市场"
-      },
-      {
-        "title": "Lovable确认以133亿美元估值再融资4亿美元",
-        "summary": "AI应用构建平台Lovable在6月达到5亿美元年化收入后，确认以133亿美元估值完成新一轮4亿美元融资。这显示了AI应用开发工具市场的快速增长。",
-        "importance": "high",
-        "sources": [
-          "TechCrunch AI"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/08/12/lovable-confirms-new-13-3b-valuation-raises-another-400m/"
-        ],
-        "credibility": 4,
-        "category": "资本市场"
-      },
-      {
-        "title": "OpenAI支持的Thrive Holdings融资20亿美元，推动企业AI应用",
-        "summary": "Thrive Holdings以120亿美元估值从软银、D1 Capital Partners和Altimeter Capital等投资者处融资20亿美元。该公司专注于将AI引入企业，体现了企业级AI市场的持续升温。",
-        "importance": "high",
-        "sources": [
-          "TechCrunch AI"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/08/12/openai-backed-thrive-holdings-raises-2b-to-bring-ai-to-the-enterprise/"
-        ],
-        "credibility": 4,
-        "category": "资本市场"
-      },
-      {
-        "title": "亚马逊默认使用Twitch主播内容训练AI，引发争议",
-        "summary": "亚马逊宣布将默认使用Twitch主播的直播内容训练AI，除非用户主动选择退出。Twitch首席产品官表示，如果采用选择加入机制，没人会同意。此举引发用户强烈不满，多个来源报道了此事。",
-        "importance": "high",
-        "sources": [
-          "TechCrunch AI",
-          "The Verge AI",
-          "Ars Technica"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/08/12/amazon-will-train-on-twitch-streamers-content-by-default-unless-they-opt-out/",
-          "https://www.theverge.com/tech/979112/twitch-streamers-can-now-opt-out-from-training-amazons-ai",
-          "https://arstechnica.com/ai/2026/08/twitch-content-has-trained-amazon-ai-for-years-but-users-can-opt-out-now/"
-        ],
-        "credibility": 5,
-        "category": "政策监管"
-      },
-      {
-        "title": "Anthropic新水印系统引发用户不满",
-        "summary": "Anthropic为Claude引入新的水印系统，可识别AI生成内容，但用户担心这会导致他们在工作或课堂上使用AI被察觉。社交媒体上出现大量抱怨，认为该系统侵犯隐私。",
-        "importance": "medium",
-        "sources": [
-          "TechCrunch AI"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/08/12/some-claude-users-are-mad-that-anthropics-new-watermarks-will-catch-them-cheating-at-their-jobs-classes/"
-        ],
-        "credibility": 4,
-        "category": "政策监管"
-      },
-      {
-        "title": "AI先驱呼吁保持开放，应对安全担忧",
-        "summary": "在Ai4大会上，Geoffrey Hinton、李飞飞和吴恩达三位AI先驱就AI安全、开源和监管展开辩论。他们主张在安全担忧下保持开放，并讨论美国如何应对中国在AI领域的进展。",
-        "importance": "high",
-        "sources": [
-          "TechCrunch AI"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/08/12/as-ai-safety-concerns-mount-three-pioneers-make-the-case-for-staying-open/"
-        ],
-        "credibility": 5,
-        "category": "政策监管"
-      },
-      {
-        "title": "AI代码测试初创公司Blacksmith估值一年内飙升近10倍",
-        "summary": "Blacksmith的估值在不到一年内从约5500万美元跃升至5.5亿美元，收入增长超过十倍。这反映了AI编程和软件验证领域的投资热潮。",
-        "importance": "medium",
-        "sources": [
-          "TechCrunch AI"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/08/12/blacksmiths-valuation-jumps-10x-to-550m-as-ai-coding-fuels-software-validation/"
-        ],
-        "credibility": 4,
-        "category": "资本市场"
-      },
-      {
-        "title": "谷歌发布Pixel 11系列及多项Gemini AI功能",
-        "summary": "在Made by Google 2026活动上，谷歌发布了Pixel 11系列手机、Pixel Watch 5、Pixel Tag追踪器，并展示了大量Gemini AI功能。硬件升级有限，但AI体验成为重点。",
-        "importance": "high",
-        "sources": [
-          "TechCrunch AI",
-          "The Verge AI",
-          "Ars Technica",
-          "ZDNet AI"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/08/12/google-unveils-pixel-11-lineup-new-airtag-rival-and-gemini-features-at-made-by-google-2026/",
-          "https://www.theverge.com/tech/978094/pixel-watch-5-hands-on-made-by-google-gemini-wearables-smartwatch",
-          "https://arstechnica.com/gadgets/2026/08/google-reveals-2026-hardware-lineup-pixel-11-pixel-watch-5-and-pixel-tag/",
-          "https://www.zdnet.com/article/everything-announced-at-made-by-google-2026-pixel-11-pro-fold-pixel-watch-5/"
-        ],
-        "credibility": 5,
-        "category": "产业应用"
-      },
-      {
-        "title": "新字体ShieldFont可对抗AI数据抓取",
-        "summary": "研究人员开发了一种名为ShieldFont的字体，能让AI爬虫将网页内容视为乱码，同时保持人类可读。这为网站所有者提供了一种新的工具来阻止AI训练数据抓取。",
-        "importance": "medium",
-        "sources": [
-          "Ars Technica"
-        ],
-        "sourceUrls": [
-          "https://arstechnica.com/ai/2026/08/new-font-turns-ordinary-webpages-into-nonsense-for-ai-scrapers/"
-        ],
-        "credibility": 4,
-        "category": "学术突破"
-      },
-      {
-        "title": "AI工具在20个提示内发现Zoom严重漏洞",
-        "summary": "研究人员利用一个公开的AI工具，在不到20个提示的情况下发现了Zoom屏幕共享功能中的严重漏洞，可被利用劫持设备。这展示了AI在网络安全领域的潜力。",
-        "importance": "medium",
-        "sources": [
-          "Ars Technica"
-        ],
-        "sourceUrls": [
-          "https://arstechnica.com/security/2026/08/researchers-found-a-way-to-hijack-devices-through-zoom-screen-sharing/"
-        ],
-        "credibility": 4,
-        "category": "学术突破"
-      }
-    ],
-    "signals": [
-      "AI编程工具融资热潮持续，估值飙升，显示资本市场对AI应用层的高度信心",
-      "AI数据使用争议加剧，从Twitch训练到水印系统，用户隐私和内容权利成为焦点",
-      "AI安全与开放之争成为行业核心议题，先驱人物呼吁在监管与开放间寻求平衡"
-    ],
-    "sourceCount": 15
   }
 ];
