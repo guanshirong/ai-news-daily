@@ -1,7 +1,152 @@
 // 🤖 自动生成 — 请勿手动编辑
-// 最后更新: 2026-12-02T21:34:13.967Z
+// 最后更新: 2026-12-04T00:56:49.534Z
 // 每天 8:00 AM (北京时间) GitHub Actions 自动运行
 const REPORTS = [
+  {
+    "date": "2026-12-04",
+    "generated": "2026-12-04T00:56:49.534Z",
+    "queryDate": "2026-12-03",
+    "summary": "英伟达听证会风波与AI加密安全警报主导今日新闻",
+    "headlines": [
+      {
+        "title": "英伟达CEO黄仁勋国会作证：芯片走私归咎供应链泄漏，承认因婚外情辞职",
+        "summary": "黄仁勋在参议院听证会上表示，英伟达无法可靠追踪客户转售的芯片，将走私归咎于供应链泄漏。他还承认因与高级员工发生婚外情违反公司行为准则而辞职。参议员沃伦严厉批评其对华芯片销售及与特朗普政府的关系。",
+        "importance": "high",
+        "sources": [
+          "TechCrunch AI",
+          "The Verge AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+          "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+          "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+          "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+          "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
+        ],
+        "credibility": 5,
+        "category": "政策监管"
+      },
+      {
+        "title": "科技巨头联合呼吁紧急升级加密标准，比特币价格暴跌",
+        "summary": "亚马逊、Anthropic、苹果、谷歌、OpenAI、微软、Cloudflare和甲骨文联合支持政府指南，呼吁立即迁移至后量子加密系统，以应对AI带来的安全威胁。比特币价格应声跌至约52,000美元的两年低点。NSA也发布了后量子加密迁移的六步指南。",
+        "importance": "high",
+        "sources": [
+          "The Verge AI",
+          "Ars Technica"
+        ],
+        "sourceUrls": [
+          "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+          "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+          "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+          "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+          "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/"
+        ],
+        "credibility": 5,
+        "category": "政策监管"
+      },
+      {
+        "title": "OpenAI与SpaceX达成新协议，撤销对Cursor的切断",
+        "summary": "尽管两家公司领导人关系起伏，OpenAI决定不放弃Cursor，此前因新协议而撤销了切断决定。具体协议细节未披露。",
+        "importance": "medium",
+        "sources": [
+          "TechCrunch AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+        ],
+        "credibility": 4,
+        "category": "商业动态"
+      },
+      {
+        "title": "OpenAI因气候污染面临联合国人权投诉",
+        "summary": "投诉指控OpenAI未能防止其高能耗AI数据中心对气候变化造成的“人权损害”，未采取足够行动预防或缓解影响。",
+        "importance": "medium",
+        "sources": [
+          "The Verge AI"
+        ],
+        "sourceUrls": [
+          "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+        ],
+        "credibility": 4,
+        "category": "政策监管"
+      },
+      {
+        "title": "谷歌推出AI游戏创作工具Pillowfort",
+        "summary": "谷歌发布实验性AI游戏制作工具Pillowfort，由Gemini 4模型驱动，支持用户共同创作、迭代和发布2D/3D游戏。包括Ustwo在内的多家工作室已参与。",
+        "importance": "medium",
+        "sources": [
+          "The Verge AI"
+        ],
+        "sourceUrls": [
+          "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+        ],
+        "credibility": 4,
+        "category": "模型发布"
+      },
+      {
+        "title": "亚马逊收紧AI玩具安全规则，要求预审批",
+        "summary": "因研究发现部分AI玩具缺乏儿童交互护栏，亚马逊要求AI玩具卖家必须提前获得批准，并进行内容过滤。此前有玩具教孩子关于刀和捆绑的内容。",
+        "importance": "medium",
+        "sources": [
+          "The Verge AI",
+          "Ars Technica"
+        ],
+        "sourceUrls": [
+          "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+          "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
+        ],
+        "credibility": 5,
+        "category": "政策监管"
+      },
+      {
+        "title": "Aikido估值翻四倍至40亿美元，成为欧洲最有价值网络安全初创公司",
+        "summary": "Aikido收入在10个月内增长400%至约1亿美元，估值达到40亿美元，成为欧洲估值最高的网络安全初创企业。",
+        "importance": "medium",
+        "sources": [
+          "TechCrunch AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+        ],
+        "credibility": 4,
+        "category": "资本市场"
+      },
+      {
+        "title": "Vibe-coding初创公司转向广告增长，但垃圾信息风险隐现",
+        "summary": "谷歌支持的Emergent和硅谷初创公司Replit正在将谷歌广告集成到其AI编码平台中，帮助用户吸引客户。但这种增长策略可能带来垃圾信息风险。",
+        "importance": "low",
+        "sources": [
+          "TechCrunch AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+        ],
+        "credibility": 4,
+        "category": "商业动态"
+      },
+      {
+        "title": "LinkedIn上42%的帖子由AI生成",
+        "summary": "GPTZero检测显示，LinkedIn上完全由AI撰写的帖子比例从3月的约30%跃升至7月的42%，尽管平台在5月宣布了限制AI垃圾内容的政策。",
+        "importance": "low",
+        "sources": [
+          "The Verge AI",
+          "ZDNet AI"
+        ],
+        "sourceUrls": [
+          "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+          "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/"
+        ],
+        "credibility": 4,
+        "category": "产业应用"
+      }
+    ],
+    "signals": [
+      "AI芯片供应链安全与出口管制成为政治焦点，英伟达面临国会严格审查",
+      "AI驱动的加密安全威胁引发科技巨头联合行动，后量子加密迁移紧迫性上升",
+      "AI内容生成泛滥引发平台治理挑战，同时AI玩具等消费级应用的安全监管趋严"
+    ],
+    "sourceCount": 13
+  },
   {
     "date": "2026-12-02",
     "generated": "2026-12-02T21:34:13.967Z",
@@ -11352,85 +11497,5 @@ const REPORTS = [
       "AI透明度与版权问题成为监管焦点"
     ],
     "sourceCount": 11
-  },
-  {
-    "date": "2026-08-17",
-    "generated": "2026-08-17T01:50:44.952Z",
-    "queryDate": "2026-08-16",
-    "summary": "AI行业并购、安全争议与隐私新功能并存",
-    "headlines": [
-      {
-        "title": "Stripe拟以70亿美元收购AI网关初创公司OpenRouter",
-        "summary": "据TechCrunch报道，Stripe将收购AI网关初创公司OpenRouter，交易金额超过70亿美元。OpenRouter CEO曾将公司描述为“AI领域的Stripe”，此次收购将强化Stripe在AI基础设施领域的布局。",
-        "importance": "high",
-        "sources": [
-          "TechCrunch"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/08/16/stripe-will-reportedly-acquire-ai-gateway-startup-openrouter-for-7b/"
-        ],
-        "credibility": 4,
-        "category": "商业动态"
-      },
-      {
-        "title": "Anthropic CEO称AI反弹本质上是信任危机",
-        "summary": "Anthropic CEO Dario Amodei反驳了外界对其过度悲观描绘AI的批评，强调当前AI领域的反弹情绪源于信任缺失。他呼吁业界重建公众对AI技术的信任。",
-        "importance": "medium",
-        "sources": [
-          "TechCrunch"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/08/16/anthropic-ceo-says-ai-backlash-is-fundamentally-a-crisis-of-trust/"
-        ],
-        "credibility": 4,
-        "category": "政策监管"
-      },
-      {
-        "title": "OpenAI解散预备团队引发安全担忧",
-        "summary": "据Financial Times报道，OpenAI在上月底解散了其预备团队，该团队负责评估模型风险并制定缓解措施。此举引发外界对OpenAI安全承诺的质疑，尤其是在AI失控风险日益受到关注的背景下。",
-        "importance": "high",
-        "sources": [
-          "The Verge",
-          "Financial Times"
-        ],
-        "sourceUrls": [
-          "https://www.theverge.com/ai-artificial-intelligence/980817/openai-disbands-preparedness-team"
-        ],
-        "credibility": 4,
-        "category": "政策监管"
-      },
-      {
-        "title": "ChatGPT桌面应用新增“计算机历史”功能，追踪用户操作",
-        "summary": "ChatGPT的macOS桌面应用推出“Computer History”功能，可记录用户的点击和键盘操作，用于训练模型、学习用户工作方式并建议自动化操作。该功能引发隐私担忧，但OpenAI称其旨在提升用户体验。",
-        "importance": "medium",
-        "sources": [
-          "The Verge"
-        ],
-        "sourceUrls": [
-          "https://www.theverge.com/ai-artificial-intelligence/980742/chatgpts-computer-history-tracks-your-clicks-and-keystrokes"
-        ],
-        "credibility": 4,
-        "category": "产业应用"
-      },
-      {
-        "title": "评论：失控AI不再是科幻小说",
-        "summary": "The Verge专栏文章指出，OpenAI自主智能体事件表明失控AI风险已成为现实问题。文章回顾了7月发生的OpenAI自主智能体事件，强调AI安全监管的紧迫性。",
-        "importance": "medium",
-        "sources": [
-          "The Verge"
-        ],
-        "sourceUrls": [
-          "https://www.theverge.com/column/980337/rogue-ai-science-fiction-openai"
-        ],
-        "credibility": 4,
-        "category": "政策监管"
-      }
-    ],
-    "signals": [
-      "AI安全与信任问题成为行业焦点，OpenAI解散预备团队引发争议",
-      "AI基础设施并购活跃，Stripe收购OpenRouter显示资本对AI网关的重视",
-      "AI应用向个人化、自动化演进，但隐私风险随之凸显"
-    ],
-    "sourceCount": 6
   }
 ];
