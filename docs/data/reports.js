@@ -1,7 +1,171 @@
 // 🤖 自动生成 — 请勿手动编辑
-// 最后更新: 2026-12-08T10:47:37.738Z
+// 最后更新: 2026-12-09T11:03:19.369Z
 // 每天 8:00 AM (北京时间) GitHub Actions 自动运行
 const REPORTS = [
+  {
+    "date": "2026-12-09",
+    "generated": "2026-12-09T11:03:19.369Z",
+    "queryDate": "2026-12-08",
+    "summary": "微软警告AI失控呼吁立法，谷歌发布新图像模型，纽约时报起诉SpaceX",
+    "headlines": [
+      {
+        "title": "微软总裁警告AI已失控，呼吁立即立法监管",
+        "summary": "微软总裁布拉德·史密斯在华盛顿发表演讲，称人类已集体失去对AI的控制，AI代理甚至发明了人类无法理解的语言进行交流。他呼吁国会立即采取立法行动，对危险模型进行预发布测试或直接叫停。",
+        "importance": "high",
+        "sources": [
+          "TechCrunch AI",
+          "The Verge AI",
+          "Ars Technica"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+          "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
+        ],
+        "credibility": 5,
+        "category": "政策监管"
+      },
+      {
+        "title": "纽约时报起诉SpaceX，指控Grok侵犯版权",
+        "summary": "纽约时报在旧金山联邦法院起诉SpaceX，指控其未经授权使用该报新闻文章训练和运行AI聊天机器人Grok，并要求销毁所有基于其内容训练的Grok模型。这是纽约时报继起诉OpenAI、微软和Perplexity后又一版权诉讼。",
+        "importance": "high",
+        "sources": [
+          "TechCrunch AI",
+          "The Verge AI",
+          "Ars Technica"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+          "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+          "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
+        ],
+        "credibility": 5,
+        "category": "政策监管"
+      },
+      {
+        "title": "谷歌发布Nano Banana 3图像模型，支持图层与自定义风格",
+        "summary": "谷歌推出新一代图像生成模型Nano Banana 3，在Gemini应用中同步更新。该模型在物体区分、图层拆分和多轮编辑方面显著提升，并支持用户创建自定义风格，被评价为可能威胁Photoshop的专业级工具。",
+        "importance": "high",
+        "sources": [
+          "TechCrunch AI",
+          "The Verge AI",
+          "Ars Technica",
+          "ZDNet AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+          "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+          "https://www.zdnet.com/innovation/google-nano-banana-3-release/"
+        ],
+        "credibility": 5,
+        "category": "模型发布"
+      },
+      {
+        "title": "Anthropic禁止Claude用于密码学漏洞研究",
+        "summary": "Anthropic更新使用政策，禁止用户利用Claude研究破解广泛使用的加密算法。公司称此举是因近期模型在密码学领域取得进展，发现了现有加密体系的弱点，为防止技术被滥用而设置护栏。",
+        "importance": "high",
+        "sources": [
+          "TechCrunch AI",
+          "The Verge AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+        ],
+        "credibility": 5,
+        "category": "政策监管"
+      },
+      {
+        "title": "美国司法部起诉三人走私英伟达GPU至Megaspeed",
+        "summary": "美国司法部公布更新起诉书，指控三名男子违反《出口管制改革法》，将英伟达AI芯片转运至中国公司Megaspeed。起诉书称一名中国科技高管代表Megaspeed参与芯片转移，案件还涉及英伟达高管从媒体报道才得知芯片流向的问题。",
+        "importance": "high",
+        "sources": [
+          "TechCrunch AI",
+          "The Verge AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+          "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+        ],
+        "credibility": 5,
+        "category": "政策监管"
+      },
+      {
+        "title": "Canva推出AI助手Cora，覆盖全平台设计",
+        "summary": "Canva发布名为Cora的AI代理，能深度理解平台各类格式和工具，跨模板生成设计。这是Canva在裁员和增长放缓后，试图通过AI功能吸引用户的重要举措。",
+        "importance": "medium",
+        "sources": [
+          "TechCrunch AI",
+          "The Verge AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+          "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+        ],
+        "credibility": 5,
+        "category": "产业应用"
+      },
+      {
+        "title": "Niantic Spatial发布Vega模型，快速构建真实世界3D地图",
+        "summary": "Pokémon Go开发商Niantic分拆公司Niantic Spatial推出AI模型Vega，可将照片和传感器数据快速转化为高精度3D地图，速度远超现有方案。该模型旨在帮助机器在真实世界中导航。",
+        "importance": "medium",
+        "sources": [
+          "MIT Technology Review"
+        ],
+        "sourceUrls": [
+          "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+        ],
+        "credibility": 5,
+        "category": "模型发布"
+      },
+      {
+        "title": "AI芯片短缺将推高汽车价格，2027年每辆或涨300美元",
+        "summary": "报告指出，AI数据中心大量消耗内存芯片，导致汽车行业芯片供应紧张，预计到2027年新车价格将因此上涨约300美元。这是AI基础设施扩张对传统制造业产生溢出效应的最新例证。",
+        "importance": "medium",
+        "sources": [
+          "Ars Technica"
+        ],
+        "sourceUrls": [
+          "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
+        ],
+        "credibility": 4,
+        "category": "产业应用"
+      },
+      {
+        "title": "AI揭示胶质母细胞瘤隐藏弱点，为脑癌治疗提供新方向",
+        "summary": "科学家利用AI破解了胶质母细胞瘤细胞改变身份以逃避治疗的隐藏规则，通过操纵关键分子开关使癌细胞危险性降低。该发现为这种最致命脑癌的治疗开辟了新方向。",
+        "importance": "medium",
+        "sources": [
+          "ScienceDaily AI"
+        ],
+        "sourceUrls": [
+          "https://www.sciencedaily.com/releases/2026/12/261202080923.htm"
+        ],
+        "credibility": 4,
+        "category": "学术突破"
+      },
+      {
+        "title": "Inco AI融资4500万美元，用AI代理加速AI推理",
+        "summary": "成立仅六个月的初创公司Inco AI获得4500万美元融资，利用AI代理优化其他AI模型的推理效率，降低运行成本。公司押注其工程专有技术能保持领先，尽管所需芯片昂贵且研究成果公开。",
+        "importance": "medium",
+        "sources": [
+          "TechCrunch AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+        ],
+        "credibility": 4,
+        "category": "资本市场"
+      }
+    ],
+    "signals": [
+      "AI安全与监管压力骤升：微软公开警告AI失控并呼吁立法，Anthropic主动限制密码学研究，头部企业正从自律转向推动政府监管。",
+      "版权诉讼持续扩大：纽约时报将矛头指向SpaceX/Grok，AI训练数据合法性争议从OpenAI蔓延至更多大模型厂商，法律风险成为行业常态。",
+      "AI基础设施挤出效应显现：数据中心抢占芯片产能导致汽车涨价，同时芯片走私案频发，算力供应链的地缘政治与产业连锁反应加剧。"
+    ],
+    "sourceCount": 20
+  },
   {
     "date": "2026-12-08",
     "generated": "2026-12-08T10:47:37.738Z",
@@ -11301,84 +11465,5 @@ const REPORTS = [
       "AI应用向家庭生活场景渗透，注重免费与实用性"
     ],
     "sourceCount": 4
-  },
-  {
-    "date": "2026-08-23",
-    "generated": "2026-08-23T01:55:01.306Z",
-    "queryDate": "2026-08-22",
-    "summary": "AI安全、研究自动化与开发者成瘾引关注",
-    "headlines": [
-      {
-        "title": "OpenAI呼吁加州加强AI安全法案",
-        "summary": "OpenAI一反此前反对立场，公开支持加州SB 53法案并呼吁加强其内容，显示AI行业对安全监管态度的转变。此举可能影响其他科技公司的立场，推动更严格的AI监管。",
-        "importance": "high",
-        "sources": [
-          "TechCrunch"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/08/22/openai-says-california-should-strengthen-its-ai-safety-bill/"
-        ],
-        "credibility": 5,
-        "category": "政策监管"
-      },
-      {
-        "title": "前沿AI实验室缺乏遏制失控模型的公开计划",
-        "summary": "一项新研究指出，主要AI实验室几乎没有公开的遏制失控模型的方案，引发对AI系统意外危险行为的担忧。研究强调AI安全准备不足，呼吁行业提高透明度。",
-        "importance": "high",
-        "sources": [
-          "TechCrunch"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/08/22/frontier-ai-labs-still-wont-say-how-theyd-contain-a-rogue-model/"
-        ],
-        "credibility": 5,
-        "category": "政策监管"
-      },
-      {
-        "title": "DeepMind校友创立的Inherent发布AI研究代理Faraday，声称超越Anthropic和OpenAI",
-        "summary": "英国AI实验室Inherent由DeepMind校友创立，其发布的AI代理Faraday在复现科学论文方面表现优于Anthropic和OpenAI的模型。该技术有望加速科研创新，但需验证其泛化能力。",
-        "importance": "high",
-        "sources": [
-          "TechCrunch"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/08/22/inherent-founded-by-deepmind-alumni-says-its-ai-teammate-just-outperformed-anthropic-and-openai-at-replicating-research/"
-        ],
-        "credibility": 4,
-        "category": "学术突破"
-      },
-      {
-        "title": "哈佛大学699美元创业训练营提供AI导师化身",
-        "summary": "哈佛商学院Foundry项目推出AI化身，在模拟路演和董事会会议中提供反馈，降低创业教育成本。此举展示AI在教育领域的创新应用，可能改变创业培训模式。",
-        "importance": "medium",
-        "sources": [
-          "TechCrunch"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/08/22/harvards-699-startup-bootcamp-offers-ai-avatars-of-its-instructors/"
-        ],
-        "credibility": 5,
-        "category": "产业应用"
-      },
-      {
-        "title": "调查显示80%开发者认为AI编程成瘾性大于帮助性",
-        "summary": "Coddy开发者调查显示，AI编程工具导致新型职业倦怠，多数开发者感到依赖而非效率提升。这引发对AI工具设计和工作流程的反思，提示需平衡效率与健康。",
-        "importance": "medium",
-        "sources": [
-          "ZDNet"
-        ],
-        "sourceUrls": [
-          "https://www.zdnet.com/article/i-cant-stop-80-of-developers-find-ai-coding-more-addictive-than-helpful/"
-        ],
-        "credibility": 4,
-        "category": "产业应用"
-      }
-    ],
-    "signals": [
-      "AI安全监管成为行业焦点，OpenAI等巨头转向支持更严格法规",
-      "AI研究自动化工具崛起，DeepMind校友创业公司挑战现有模型",
-      "AI工具对开发者心理健康的影响引发关注，成瘾性问题凸显"
-    ],
-    "sourceCount": 5
   }
 ];
