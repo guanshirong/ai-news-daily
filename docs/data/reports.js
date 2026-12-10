@@ -1,7 +1,155 @@
 // 🤖 自动生成 — 请勿手动编辑
-// 最后更新: 2026-12-09T11:03:19.369Z
+// 最后更新: 2026-12-10T14:16:24.922Z
 // 每天 8:00 AM (北京时间) GitHub Actions 自动运行
 const REPORTS = [
+  {
+    "date": "2026-12-10",
+    "generated": "2026-12-10T14:16:24.922Z",
+    "queryDate": "2026-12-09",
+    "summary": "AI代理与基础设施投资活跃，监管与安全议题升温",
+    "headlines": [
+      {
+        "title": "AI药物发现初创Valkai估值达15亿美元，获红杉、Index、a16z投资",
+        "summary": "由29岁创始人Vignesh Rajendran领导的Valkai宣布完成B轮融资，估值15亿美元，公司成立不到两年。投资方包括红杉资本、Index Ventures和a16z，显示资本对AI驱动药物发现的持续看好。",
+        "importance": "high",
+        "sources": [
+          "TechCrunch AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+        ],
+        "credibility": 4,
+        "category": "资本市场"
+      },
+      {
+        "title": "谷歌全球推出Gemini工作代理及可定制“Minis”助手",
+        "summary": "谷歌宣布全球范围推出Gemini代理，可在Google Workspace及Slack等连接服务中执行任务，同时允许用户创建个人或团队专用的“Minis”AI助手。此举标志着谷歌将AI代理深度嵌入生产力工具。",
+        "importance": "high",
+        "sources": [
+          "TechCrunch AI",
+          "The Verge AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+          "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+        ],
+        "credibility": 4,
+        "category": "模型发布"
+      },
+      {
+        "title": "OpenAI为ChatGPT新增暴力风险对话干预措施",
+        "summary": "OpenAI详细说明ChatGPT的新保护措施，可对“持续且令人担忧地关注暴力”的对话进行干预，包括自动聊天警告、结束对话及暂停账户访问。测试中启用保护的账户发送相关消息减少43%。",
+        "importance": "high",
+        "sources": [
+          "The Verge AI"
+        ],
+        "sourceUrls": [
+          "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+        ],
+        "credibility": 4,
+        "category": "政策监管"
+      },
+      {
+        "title": "参议员Hawley提出数据中心暂停法案，系共和党首例",
+        "summary": "共和党参议员Josh Hawley提出数据中心暂停法案，成为首位提出此类法案的共和党人。中期选举显示数据中心在选民中不受欢迎，共和党议员可能面临更大压力。",
+        "importance": "high",
+        "sources": [
+          "TechCrunch AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+        ],
+        "credibility": 4,
+        "category": "政策监管"
+      },
+      {
+        "title": "研究显示AI杰文斯悖论可能正在减弱",
+        "summary": "Citadel Securities和支出平台Ramp的新研究表明，支撑AI基础设施支出繁荣的杰文斯悖论开始出现裂痕。若趋势持续，可能影响对AI算力需求无限增长的预期。",
+        "importance": "medium",
+        "sources": [
+          "TechCrunch AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
+        ],
+        "credibility": 4,
+        "category": "产业应用"
+      },
+      {
+        "title": "Anthropic为Claude推出探索页面，可查找同事创建的工件",
+        "summary": "Anthropic为Claude新增探索页面，允许用户发现同事创建的工件，并发布公共工件精选页面。该功能旨在促进团队协作和AI生成内容的复用。",
+        "importance": "medium",
+        "sources": [
+          "TechCrunch AI",
+          "ZDNet AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+          "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/"
+        ],
+        "credibility": 4,
+        "category": "模型发布"
+      },
+      {
+        "title": "Meta的Muse登陆Messenger，与谷歌AI代理Minis同期竞争",
+        "summary": "Meta将其AI助手Muse引入Messenger，借助用户熟悉的聊天应用形式扩大触达，无需单独下载应用。此举与谷歌同日推出Gemini Minis形成直接竞争。",
+        "importance": "medium",
+        "sources": [
+          "TechCrunch AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+        ],
+        "credibility": 4,
+        "category": "模型发布"
+      },
+      {
+        "title": "ChatGPT重回美国苹果App Store免费榜第一",
+        "summary": "ChatGPT再次成为美国iPhone免费应用下载榜榜首，紧随其后的是Google Gemini、TikTok、WhatsApp等。显示ChatGPT在消费级AI应用中的持续领先地位。",
+        "importance": "medium",
+        "sources": [
+          "TechCrunch AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+        ],
+        "credibility": 4,
+        "category": "产业应用"
+      },
+      {
+        "title": "纽约州长称借助AI完成超过500项改革",
+        "summary": "纽约州长Kathy Hochul宣布在数十个州机构中推行数百项监管改革，利用AI削减繁文缛节，并计划进一步扩大。这是政府层面利用AI提升效率的显著案例。",
+        "importance": "medium",
+        "sources": [
+          "The Verge AI"
+        ],
+        "sourceUrls": [
+          "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms"
+        ],
+        "credibility": 4,
+        "category": "政策监管"
+      },
+      {
+        "title": "OpenRouter报告：2026年代理使用的token量增长24倍",
+        "summary": "OpenRouter的“State of AI 2026”报告显示，AI代理使用的token量是人类的24倍，并列出其他九项发现。该数据凸显代理式AI的快速普及及其对算力消耗的影响。",
+        "importance": "medium",
+        "sources": [
+          "ZDNet AI"
+        ],
+        "sourceUrls": [
+          "https://www.zdnet.com/innovation/openrouter-state-of-ai-2026-findings/"
+        ],
+        "credibility": 3,
+        "category": "产业应用"
+      }
+    ],
+    "signals": [
+      "AI代理正从实验走向规模化部署，谷歌、Meta等巨头同日推出面向工作和消费场景的代理产品，代理使用量激增。",
+      "AI基础设施投资热潮出现分化信号：一方面数据中心建设面临政治阻力，另一方面杰文斯悖论研究显示需求增长可能放缓。",
+      "AI安全与监管持续加码：OpenAI强化暴力风险干预，共和党首次提出数据中心暂停法案，政府机构开始利用AI推动监管改革。"
+    ],
+    "sourceCount": 12
+  },
   {
     "date": "2026-12-09",
     "generated": "2026-12-09T11:03:19.369Z",
@@ -11399,71 +11547,5 @@ const REPORTS = [
       "AI监管风险上升：SEC和州级调查针对AI基金和AI代理安全事件，监管框架正在收紧。"
     ],
     "sourceCount": 13
-  },
-  {
-    "date": "2026-08-24",
-    "generated": "2026-08-24T01:52:35.816Z",
-    "queryDate": "2026-08-23",
-    "summary": "AI模型神秘发布与版权争议成焦点",
-    "headlines": [
-      {
-        "title": "神秘AI模型Ox Alpha引发网络热议",
-        "summary": "一个名为Ox Alpha的神秘AI模型在互联网上引发广泛猜测，其背后团队和具体能力尚未公开。该模型在特定社区中引起狂热讨论，但缺乏官方信息，可信度待验证。",
-        "importance": "medium",
-        "sources": [
-          "TechCrunch AI"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/08/23/whos-behind-the-new-stealth-model-ox-alpha/"
-        ],
-        "credibility": 4,
-        "category": "模型发布"
-      },
-      {
-        "title": "Linkdaze智能日历：AI驱动的家庭管理工具",
-        "summary": "Linkdaze推出的智能日历不仅管理日程，还集成了AI膳食计划等功能，旨在帮助家庭高效运转。该产品不设付费墙，免费提供核心功能，在同类产品中脱颖而出。",
-        "importance": "low",
-        "sources": [
-          "TechCrunch AI"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/08/23/linkdazes-smart-calendar-is-built-to-run-a-household-not-just-track-a-schedule/"
-        ],
-        "credibility": 4,
-        "category": "产业应用"
-      },
-      {
-        "title": "Flock CEO呼吁妥协以应对监控技术争议",
-        "summary": "监控技术公司Flock Safety因潜在滥用风险面临公众强烈反对，其CEO呼吁各方寻求妥协方案。该事件凸显AI监控技术在隐私与安全之间的平衡难题。",
-        "importance": "medium",
-        "sources": [
-          "TechCrunch AI"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/08/23/flock-ceo-calls-for-compromise-as-surveillance-company-faces-growing-backlash/"
-        ],
-        "credibility": 4,
-        "category": "政策监管"
-      },
-      {
-        "title": "AI训练使用版权书籍的法律争议复杂化",
-        "summary": "多数作者在不知情的情况下，其作品被用于训练AI模型，这可能威胁其生计。法律上是否允许此类行为尚无定论，但争议日益加剧，或推动版权法规改革。",
-        "importance": "high",
-        "sources": [
-          "TechCrunch AI"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/08/23/is-it-legal-to-train-ai-models-on-copyrighted-books-its-complicated/"
-        ],
-        "credibility": 4,
-        "category": "政策监管"
-      }
-    ],
-    "signals": [
-      "AI模型发布趋向神秘化，引发市场猜测与关注",
-      "AI版权问题成为监管焦点，法律框架面临挑战",
-      "AI应用向家庭生活场景渗透，注重免费与实用性"
-    ],
-    "sourceCount": 4
   }
 ];
