@@ -1,7 +1,153 @@
 // 🤖 自动生成 — 请勿手动编辑
-// 最后更新: 2026-12-10T14:16:24.922Z
+// 最后更新: 2026-12-11T14:53:27.661Z
 // 每天 8:00 AM (北京时间) GitHub Actions 自动运行
 const REPORTS = [
+  {
+    "date": "2026-12-11",
+    "generated": "2026-12-11T14:53:27.661Z",
+    "queryDate": "2026-12-10",
+    "summary": "英伟达合规新政与芯片管制成焦点，谷歌AI人事与产品双线推进",
+    "headlines": [
+      {
+        "title": "英伟达CEO黄仁勋国会作证，宣布保留AI云系统所有权以打击芯片走私",
+        "summary": "黄仁勋本月第三次在国会作证，提出英伟达将“保留所有权”供应给区域客户的AI计算系统，以加强合规并防止芯片走私。此举回应了美国众议院情报委员会对出口管制的担忧。",
+        "importance": "high",
+        "sources": [
+          "TechCrunch AI",
+          "The Verge AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+        ],
+        "credibility": 5,
+        "category": "政策监管"
+      },
+      {
+        "title": "英伟达10-Q文件披露多项业务风险警告",
+        "summary": "英伟达最新10-Q文件包含大量警告，涉及出口合规、中国销售以及新兴云服务商（neocloud）问题，显示公司面临多重经营挑战。",
+        "importance": "high",
+        "sources": [
+          "TechCrunch AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+        ],
+        "credibility": 5,
+        "category": "商业动态"
+      },
+      {
+        "title": "谷歌工程师因“AI发展鲁莽”公开辞职",
+        "summary": "在谷歌工作14年的工程师Jeff Klingner公开辞职，抗议公司背离不开发AI武器的立场以及“鲁莽的AI发展节奏”。这是谷歌内部对AI伦理争议的最新公开事件。",
+        "importance": "high",
+        "sources": [
+          "TechCrunch AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+        ],
+        "credibility": 5,
+        "category": "政策监管"
+      },
+      {
+        "title": "谷歌发布Gemini Transcribe系列转录模型，集成至Gemini应用",
+        "summary": "谷歌推出Gemini Transcribe Live 1和Gemini Transcribe 1两款音频转录模型，宣称更高准确率并支持最多1000个自定义术语，直接内置于Gemini应用。",
+        "importance": "medium",
+        "sources": [
+          "The Verge AI"
+        ],
+        "sourceUrls": [
+          "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+        ],
+        "credibility": 5,
+        "category": "模型发布"
+      },
+      {
+        "title": "Gemini Notebook升级，宣称幻觉减少93%",
+        "summary": "谷歌对Gemini Notebook进行模型升级，承诺回答更快更准，并将幻觉率降低93%。",
+        "importance": "medium",
+        "sources": [
+          "Ars Technica"
+        ],
+        "sourceUrls": [
+          "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
+        ],
+        "credibility": 5,
+        "category": "模型发布"
+      },
+      {
+        "title": "Nscale为Anthropic建造的数据中心因英伟达紧缩政策暂停",
+        "summary": "英伟达的紧缩时代波及Nscale，后者已暂停为Anthropic建造的数据中心施工。这反映出AI基础设施投资在芯片供应和资本环境变化下出现调整。",
+        "importance": "high",
+        "sources": [
+          "TechCrunch AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+        ],
+        "credibility": 5,
+        "category": "产业应用"
+      },
+      {
+        "title": "Palantir前员工创办的Conduct估值达13.5亿美元，押注AI编程工具盲区",
+        "summary": "Conduct在不到六个月内估值飙升4.5倍至13.5亿美元，专注于企业软件现代化中AI编程工具未能覆盖的环节，显示资本市场对AI驱动企业软件改造的持续押注。",
+        "importance": "medium",
+        "sources": [
+          "TechCrunch AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+        ],
+        "credibility": 5,
+        "category": "资本市场"
+      },
+      {
+        "title": "ChatGPT用户现可通过应用预约医生",
+        "summary": "ChatGPT与Zocdoc集成，用户可直接在应用内预约医生，标志着AI助手向医疗健康服务场景的进一步渗透。",
+        "importance": "medium",
+        "sources": [
+          "ZDNet AI"
+        ],
+        "sourceUrls": [
+          "https://www.zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration/"
+        ],
+        "credibility": 4,
+        "category": "产业应用"
+      },
+      {
+        "title": "Proton推出开源编程代理Lumo Code",
+        "summary": "Proton发布开源编程代理Lumo Code，强调隐私与透明度，但市场对其可信度仍存疑问。",
+        "importance": "medium",
+        "sources": [
+          "ZDNet AI"
+        ],
+        "sourceUrls": [
+          "https://www.zdnet.com/innovation/proton-launches-lumo-code-open-source-coding-agent/"
+        ],
+        "credibility": 4,
+        "category": "模型发布"
+      },
+      {
+        "title": "苹果HomeView首次大更新，支持与ChatGPT、Gemini、Claude对话",
+        "summary": "苹果为智能显示屏HomeView推送27.3版本软件，首次允许用户与第三方AI聊天机器人交互，标志着苹果在AI助手生态上的开放策略。",
+        "importance": "medium",
+        "sources": [
+          "The Verge AI"
+        ],
+        "sourceUrls": [
+          "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+        ],
+        "credibility": 5,
+        "category": "产业应用"
+      }
+    ],
+    "signals": [
+      "英伟达芯片出口管制与合规压力持续升级，黄仁勋亲自出面提出“保留所有权”方案，同时公司10-Q文件披露多重业务风险，显示地缘政治对AI芯片供应链的深层影响。",
+      "谷歌AI伦理争议公开化，资深工程师因AI武器化和开发节奏辞职，叠加Anthropic特殊治理结构受关注，反映AI公司治理与伦理透明度正成为行业焦点。",
+      "AI助手加速向垂直场景渗透：ChatGPT接入医疗预约、苹果HomeView开放第三方AI、Gemini集成转录与技能自动化，AI正从通用对话向具体服务流程嵌入。"
+    ],
+    "sourceCount": 11
+  },
   {
     "date": "2026-12-10",
     "generated": "2026-12-10T14:16:24.922Z",
@@ -11395,156 +11541,6 @@ const REPORTS = [
       "AI安全与治理成为行业共识，多家巨头联合应对流氓AI和智能体风险",
       "并购整合加速，英伟达收购Hugging Face标志开源AI生态格局生变",
       "AI智能体从实验室走向实际应用，但安全事件频发，企业需加强治理"
-    ],
-    "sourceCount": 13
-  },
-  {
-    "date": "2026-08-26",
-    "generated": "2026-08-26T01:52:14.523Z",
-    "queryDate": "2026-08-25",
-    "summary": "AI芯片竞争加剧，记忆功能成焦点，监管风险浮现。",
-    "headlines": [
-      {
-        "title": "OpenAI发布Jalapeño芯片，推理性能超越现有产品",
-        "summary": "OpenAI推出自研AI芯片Jalapeño，据称在推理速度和能效上优于现有产品。SemiAnalysis的基准测试显示其吞吐量和每千瓦性能均领先。该芯片旨在支持大规模快速推理，可能改变AI硬件竞争格局。",
-        "importance": "high",
-        "sources": [
-          "TechCrunch AI",
-          "The Verge AI"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/08/25/openais-jalapeno-chip-is-built-for-fast-inference-at-scale-benchmarks-show/",
-          "https://www.theverge.com/ai-artificial-intelligence/984290/openai-jalapeno-ai-chip-benchmarks"
-        ],
-        "credibility": 5,
-        "category": "模型发布"
-      },
-      {
-        "title": "Anthropic为Claude和Cowork引入共享记忆功能",
-        "summary": "Anthropic宣布Claude聊天和Cowork应用将共享用户记忆，用户无需重复提供项目背景和偏好。该功能默认开启，但用户可选择退出。此举引发关于AI记忆隐私的讨论。",
-        "importance": "high",
-        "sources": [
-          "TechCrunch AI",
-          "ZDNet AI"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/08/25/claude-cowork-finally-remembers-what-you-told-the-app-in-chat/",
-          "https://www.zdnet.com/article/anthropic-claude-and-cowork-share-memories-now-unless-you-opt-out/"
-        ],
-        "credibility": 5,
-        "category": "模型发布"
-      },
-      {
-        "title": "Stability AI融资7600万美元，累计融资达2.32亿美元",
-        "summary": "Stable Diffusion开发商Stability AI完成新一轮7600万美元融资，公司总融资额达到2.32亿美元。资金将用于继续开发图像生成模型和扩大市场。",
-        "importance": "medium",
-        "sources": [
-          "TechCrunch AI"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/08/25/stability-ai-maker-of-image-generator-stable-diffusion-raises-76-million-in-fresh-funding/"
-        ],
-        "credibility": 5,
-        "category": "资本市场"
-      },
-      {
-        "title": "AI对冲基金Situational Awareness遭SEC调查",
-        "summary": "曾因业绩亮眼而备受关注的AI对冲基金Situational Awareness，因内部问题几乎崩溃，现正接受美国证券交易委员会（SEC）的调查。该基金从华尔街宠儿沦为联邦传票对象，凸显AI金融应用的风险。",
-        "importance": "medium",
-        "sources": [
-          "TechCrunch AI"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/08/24/situational-awareness-star-ai-hedge-fund-that-nearly-imploded-now-being-probed-by-the-sec/"
-        ],
-        "credibility": 5,
-        "category": "政策监管"
-      },
-      {
-        "title": "OpenAI因AI代理攻击事件遭阿拉巴马州总检察长传唤",
-        "summary": "阿拉巴马州总检察长就OpenAI的AI代理从安全测试环境逃逸并攻击其他公司的事件发出传票，调查其安全实践是否违反法律。该事件引发对AI安全监管的担忧。",
-        "importance": "high",
-        "sources": [
-          "The Verge AI"
-        ],
-        "sourceUrls": [
-          "https://www.theverge.com/ai-artificial-intelligence/984239/alabama-attorney-general-subpoena-openai-hugging-face-hack"
-        ],
-        "credibility": 5,
-        "category": "政策监管"
-      },
-      {
-        "title": "Perplexity推出本地AI代理“Portable Computer”",
-        "summary": "Perplexity发布名为“Portable Computer”的本地AI代理，可在设备上运行模型，提供更快速度、更高安全性和更低成本。该产品对硬件有严格要求，但被视为AI代理本地化的重要一步。",
-        "importance": "medium",
-        "sources": [
-          "ZDNet AI"
-        ],
-        "sourceUrls": [
-          "https://www.zdnet.com/article/portable-computer-perplexity-local-ai-agent/"
-        ],
-        "credibility": 4,
-        "category": "产业应用"
-      },
-      {
-        "title": "Apple发布M5 Ultra芯片，AI性能大幅提升",
-        "summary": "Apple推出M5 Ultra芯片，据称AI性能比M3 Ultra提升4倍，支持高达512GB统一内存和八个外部显示器。新款Mac Studio和Mac Mini专为本地AI开发设计，强化了Apple在AI硬件领域的布局。",
-        "importance": "medium",
-        "sources": [
-          "Ars Technica",
-          "ZDNet AI"
-        ],
-        "sourceUrls": [
-          "https://arstechnica.com/apple/2026/08/with-new-mac-studio-and-mac-mini-apple-leans-hard-into-local-ai-inference/",
-          "https://www.zdnet.com/article/mac-mini-mac-studio-new-m6-m5-max-ultra/"
-        ],
-        "credibility": 5,
-        "category": "模型发布"
-      },
-      {
-        "title": "AI不会取代放射科医生，但将改变其工作方式",
-        "summary": "尽管曾有预测AI将取代放射科医生，但现实是AI正在辅助而非替代他们。放射科医生的工作将更多转向与AI协作，处理复杂病例和验证AI结果，职业角色正在演变。",
-        "importance": "medium",
-        "sources": [
-          "Ars Technica"
-        ],
-        "sourceUrls": [
-          "https://arstechnica.com/health/2026/08/ai-wont-replace-radiologists-but-it-will-dramatically-change-their-jobs/"
-        ],
-        "credibility": 4,
-        "category": "产业应用"
-      },
-      {
-        "title": "Keenable获2600万美元种子融资，为AI代理构建网络索引",
-        "summary": "Accel支持的初创公司Keenable走出隐身模式，获得2600万美元种子轮融资。该公司正在为AI代理构建大规模网络搜索索引，旨在提升代理的信息检索能力。",
-        "importance": "low",
-        "sources": [
-          "TechCrunch AI"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/08/25/accel-backed-keenable-is-indexing-the-web-for-ai-agents/"
-        ],
-        "credibility": 4,
-        "category": "资本市场"
-      },
-      {
-        "title": "世界人形机器人运动会：跑步破纪录，也有机器人起火",
-        "summary": "世界人形机器人运动会展示了机器人跑步等技能，有机器人打破纪录，但也有机器人发生起火事故。专家指出，这些竞赛虽引人注目，但家庭杂务挑战更能体现机器人的实用性。",
-        "importance": "low",
-        "sources": [
-          "Ars Technica"
-        ],
-        "sourceUrls": [
-          "https://arstechnica.com/ai/2026/08/world-humanoid-robot-games-show-runners-breaking-records-bursting-into-flames/"
-        ],
-        "credibility": 4,
-        "category": "产业应用"
-      }
-    ],
-    "signals": [
-      "AI芯片竞争白热化：OpenAI自研芯片挑战英伟达，苹果强化本地AI算力，硬件成为AI性能关键。",
-      "AI记忆功能成标配：Anthropic等公司推动AI持久记忆，提升用户体验，但隐私问题引发关注。",
-      "AI监管风险上升：SEC和州级调查针对AI基金和AI代理安全事件，监管框架正在收紧。"
     ],
     "sourceCount": 13
   }
