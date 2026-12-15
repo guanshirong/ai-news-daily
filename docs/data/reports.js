@@ -1,7 +1,163 @@
 // 🤖 自动生成 — 请勿手动编辑
-// 最后更新: 2026-12-14T13:51:27.436Z
+// 最后更新: 2026-12-15T19:25:04.577Z
 // 每天 8:00 AM (北京时间) GitHub Actions 自动运行
 const REPORTS = [
+  {
+    "date": "2026-12-15",
+    "generated": "2026-12-15T19:25:04.577Z",
+    "queryDate": "2026-12-14",
+    "summary": "AI巨头竞逐智能体，资本与安全风险并存",
+    "headlines": [
+      {
+        "title": "Perplexity以350亿美元估值融资，英伟达参投",
+        "summary": "Perplexity完成新一轮融资，估值达350亿美元，英伟达参与投资。公司向企业级AI的转型正在见效，成为AI搜索赛道估值最高的公司之一。",
+        "importance": "high",
+        "sources": [
+          "TechCrunch AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+        ],
+        "credibility": 4,
+        "category": "资本市场"
+      },
+      {
+        "title": "OpenAI推出Skydive：语音控制电脑的高速交互",
+        "summary": "OpenAI为ChatGPT macOS桌面应用推出Skydive升级，基于新模型GPT-6.1 Terra，可通过语音直接控制电脑完成操作，号称速度远超人类。这是OpenAI在AI智能体（Agent）方向的重要产品落地。",
+        "importance": "high",
+        "sources": [
+          "TechCrunch AI",
+          "The Verge AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        ],
+        "credibility": 4,
+        "category": "模型发布"
+      },
+      {
+        "title": "谷歌新Gemini智能体上线，免费向多国用户开放",
+        "summary": "谷歌在Gemini应用中推出新的Gemini Agent，面向美国、加拿大、澳大利亚和韩国用户免费开放。该智能体可在移动端、网页、macOS和Windows间保持单一连续对话，直接对标Muse和Instinct等竞品。",
+        "importance": "high",
+        "sources": [
+          "TechCrunch AI",
+          "Ars Technica"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+        ],
+        "credibility": 4,
+        "category": "模型发布"
+      },
+      {
+        "title": "苹果iOS 27.3扩展Siri AI能力，但Siri Recap和Live Rewind推迟发布",
+        "summary": "苹果发布iOS 27.3，扩展Siri AI功能并更新Safari、健康等应用。但公司同时宣布Siri Recap和Live Rewind两项音频智能功能不会随本次更新推出，称需继续打磨以回应反馈。",
+        "importance": "medium",
+        "sources": [
+          "TechCrunch AI",
+          "The Verge AI",
+          "ZDNet AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+          "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+          "https://www.zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed/"
+        ],
+        "credibility": 4,
+        "category": "产业应用"
+      },
+      {
+        "title": "81家美国政府机构遭AI黑客攻击，利用微软IIS漏洞",
+        "summary": "据报道，81家美国政府机构（包括NASA）遭到利用微软IIS漏洞的AI驱动黑客攻击。该漏洞被称为史上最严重的Windows漏洞之一，攻击仍在持续发酵。",
+        "importance": "high",
+        "sources": [
+          "ZDNet AI",
+          "Ars Technica"
+        ],
+        "sourceUrls": [
+          "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/",
+          "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
+        ],
+        "credibility": 4,
+        "category": "政策监管"
+      },
+      {
+        "title": "药企每小时付500美元请医生打造AI克隆体",
+        "summary": "制药公司每年向医生支付数十亿美元市场调研费用，一批初创公司正以更便宜快捷的方式替代：付费采访医生的AI克隆体而非真人。MIT科技评论深入报道了这一新兴的“AI克隆经济”。",
+        "importance": "medium",
+        "sources": [
+          "MIT Technology Review"
+        ],
+        "sourceUrls": [
+          "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+          "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+          "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/"
+        ],
+        "credibility": 5,
+        "category": "产业应用"
+      },
+      {
+        "title": "斯坦福发现磷化铌纳米线可替代铜互连，有望革新芯片",
+        "summary": "斯坦福研究人员发现磷化铌在尺寸缩小时导电性反而增强，突破了传统铜导线的物理限制。该突破可能催生更小、更强、更节能的新一代计算机芯片。",
+        "importance": "medium",
+        "sources": [
+          "ScienceDaily AI"
+        ],
+        "sourceUrls": [
+          "https://www.sciencedaily.com/releases/2026/12/261213004654.htm"
+        ],
+        "credibility": 4,
+        "category": "学术突破"
+      },
+      {
+        "title": "Kara融资820万美元，用实验室培育钻石冷却AI芯片",
+        "summary": "初创公司Kara完成820万美元融资，利用实验室培育钻石为AI芯片散热。芯片冷却已成为AI行业最棘手且成本最高的瓶颈之一。",
+        "importance": "low",
+        "sources": [
+          "TechCrunch AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+        ],
+        "credibility": 4,
+        "category": "资本市场"
+      },
+      {
+        "title": "调查：62%的AI领导者不敢向投资者披露ROI数据",
+        "summary": "Dataiku 2026年调查显示，62%的AI企业领导者不愿向投资者透露AI投资回报率数据，反映出企业对AI商业化成效的普遍焦虑。",
+        "importance": "medium",
+        "sources": [
+          "ZDNet AI"
+        ],
+        "sourceUrls": [
+          "https://www.zdnet.com/innovation/ai-roi-enterprise-dataiku-2026-survey/"
+        ],
+        "credibility": 3,
+        "category": "商业动态"
+      },
+      {
+        "title": "Linus Torvalds建议美国开发者：至少到2027年前“忽略LLM噪音”",
+        "summary": "Linux之父Linus Torvalds在Linux 7.4内核更新期间建议美国开发者至少到2027年前忽略大语言模型的炒作噪音，继续专注传统开发工作。",
+        "importance": "low",
+        "sources": [
+          "ZDNet AI"
+        ],
+        "sourceUrls": [
+          "https://www.zdnet.com/business/torvalds-linux-7-4-rc7-kernel-update-christmas/"
+        ],
+        "credibility": 3,
+        "category": "商业动态"
+      }
+    ],
+    "signals": [
+      "AI智能体（Agent）竞争白热化：OpenAI Skydive与谷歌Gemini Agent同日发布，语音/桌面控制成为新战场，智能体从聊天助手向操作系统级交互演进",
+      "AI安全风险升级：AI驱动的黑客攻击已波及81家美国政府机构，利用关键基础设施漏洞，AI攻防对抗进入实战阶段",
+      "AI商业化焦虑显现：Perplexity高估值融资与62%AI领导者隐瞒ROI数据形成反差，资本市场对AI变现能力的审视趋严"
+    ],
+    "sourceCount": 15
+  },
   {
     "date": "2026-12-14",
     "generated": "2026-12-14T13:51:27.436Z",
@@ -11306,157 +11462,5 @@ const REPORTS = [
       "AI治理进入深水区：美国政府介入版权案、纽约市限制学生使用AI，政策制定者开始积极应对AI带来的法律和伦理挑战。"
     ],
     "sourceCount": 15
-  },
-  {
-    "date": "2026-09-02",
-    "generated": "2026-09-02T04:19:03.093Z",
-    "queryDate": "2026-09-01",
-    "summary": "AI安全与商业扩张并行，多巨头发布新品。",
-    "headlines": [
-      {
-        "title": "AfterQuery成为YC史上最快独角兽，估值32亿美元",
-        "summary": "AI模型训练初创公司AfterQuery在宣布3000万美元A轮融资仅五个月后，以32亿美元估值完成新一轮融资，成为Y Combinator史上最快达到独角兽地位的公司。",
-        "importance": "high",
-        "sources": [
-          "TechCrunch"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/09/01/afterquery-reportedly-becomes-y-combinators-fastest-ever-unicorn-now-valued-at-3-2b/"
-        ],
-        "credibility": 5,
-        "category": "资本市场"
-      },
-      {
-        "title": "OpenAI新模型Astra即将发布，具备强大的计算机系统渗透能力",
-        "summary": "OpenAI预览了其最新网络安全关键大模型Astra，并介绍了为防范风险所采取的安全措施。该模型在渗透测试中表现出色，但也引发了安全担忧。",
-        "importance": "high",
-        "sources": [
-          "TechCrunch",
-          "The Verge"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/09/01/open-ais-astra-model-is-on-the-way-and-very-good-at-breaking-into-computer-systems/",
-          "https://www.theverge.com/ai-artificial-intelligence/987695/openai-astra-unreleased-model-cybersecurity-delay"
-        ],
-        "credibility": 5,
-        "category": "模型发布"
-      },
-      {
-        "title": "Anthropic发布Claude Fable 5.1，成本降低45%",
-        "summary": "Anthropic推出新一代AI模型Fable 5.1和Mythos 5.1，针对客户对价格、数据保留和过度安全限制的批评进行了改进。新模型性能更强，成本最高降低45%，特别适合智能体工作负载。",
-        "importance": "high",
-        "sources": [
-          "TechCrunch",
-          "The Verge"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/09/01/anthropics-new-fable-release-is-cheaper-less-restrictive/",
-          "https://www.theverge.com/ai-artificial-intelligence/987830/anthropic-claude-fable-mythos-5-1"
-        ],
-        "credibility": 5,
-        "category": "模型发布"
-      },
-      {
-        "title": "Google推出AI设计工具Google Pics，对标Canva",
-        "summary": "Google发布面向Workspace用户的AI创意设计工具套件Google Pics，用户通过提示词即可生成和编辑专业级图像，标志着Google在创意软件市场与Canva和Adobe展开直接竞争。",
-        "importance": "medium",
-        "sources": [
-          "TechCrunch",
-          "The Verge"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/09/01/googles-answer-to-canva-is-an-ai-tool-where-you-prompt-instead-of-design/",
-          "https://www.theverge.com/tech/987423/google-pics-ai-image-editor-generator"
-        ],
-        "credibility": 5,
-        "category": "产业应用"
-      },
-      {
-        "title": "OpenAI ChatGPT Health与Epic集成，医生可导入患者数据",
-        "summary": "OpenAI宣布ChatGPT Health与电子健康记录巨头Epic集成，为临床医生提供患者健康记录的只读访问权限，以辅助医疗决策。",
-        "importance": "medium",
-        "sources": [
-          "TechCrunch"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/09/01/chatgpt-health-adds-epic-integration-for-clinicians-to-import-patient-data/"
-        ],
-        "credibility": 5,
-        "category": "产业应用"
-      },
-      {
-        "title": "红杉孵化的Empirik获2100万美元融资，预测IT故障",
-        "summary": "Empirik是一家由红杉资本孵化的初创公司，获得2100万美元融资，旨在利用AI预测IT基础设施故障，类似于Cursor对软件工程的变革。",
-        "importance": "medium",
-        "sources": [
-          "TechCrunch"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/09/01/sequoia-incubated-empirik-launches-with-21m-to-predict-outages-before-they-happen/"
-        ],
-        "credibility": 5,
-        "category": "资本市场"
-      },
-      {
-        "title": "亚马逊Alexa新增购物提醒功能“Update Me When”",
-        "summary": "亚马逊为Alexa推出新功能“Update Me When”，可发送个性化提醒，通知用户产品发布、巡演、书籍等可能引发购买兴趣的事件，进一步融合AI与电商。",
-        "importance": "low",
-        "sources": [
-          "TechCrunch"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/09/01/amazon-alexa-can-now-alert-you-when-something-new-might-tempt-you-to-shop/"
-        ],
-        "credibility": 5,
-        "category": "产业应用"
-      },
-      {
-        "title": "AIR融资5000万美元，帮助企业审查AI代理技能",
-        "summary": "AIR公司获得5000万美元融资，其平台能够发现企业内运行的AI代理，持续审查其使用的技能和插件，并阻止不当行为，确保AI代理安全合规。",
-        "importance": "medium",
-        "sources": [
-          "TechCrunch"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/09/01/air-raises-50m-to-help-companies-vet-the-skills-and-add-ons-ai-agents-use/"
-        ],
-        "credibility": 5,
-        "category": "资本市场"
-      },
-      {
-        "title": "苹果指控OpenAI销毁证据，法律战升级",
-        "summary": "苹果在针对OpenAI的诉讼中指控其销毁证据，并申请加速取证。苹果声称前员工窃取商业机密给OpenAI，而OpenAI仅交出涉案MacBook，引发更多争议。",
-        "importance": "high",
-        "sources": [
-          "The Verge",
-          "TechCrunch"
-        ],
-        "sourceUrls": [
-          "https://www.theverge.com/tech/987575/apple-openai-destroying-evidence-trade-secrets-lawsuit",
-          "https://techcrunch.com/2026/08/31/apple-shares-shocking-evidence-against-former-employee-accused-of-stealing-company-data-for-openai/"
-        ],
-        "credibility": 5,
-        "category": "政策监管"
-      },
-      {
-        "title": "John Deere推出面向农民的AI聊天机器人JD",
-        "summary": "John Deere正在测试名为“JD”的AI助手，帮助农民基于自身数据获取最佳实践和历史趋势建议，涵盖设备设置、燃油使用等主题，旨在提高农业效益。",
-        "importance": "medium",
-        "sources": [
-          "The Verge"
-        ],
-        "sourceUrls": [
-          "https://www.theverge.com/ai-artificial-intelligence/987486/john-deere-jd-ai-chatbot"
-        ],
-        "credibility": 5,
-        "category": "产业应用"
-      }
-    ],
-    "signals": [
-      "AI安全成为焦点：OpenAI因Hugging Face事件推迟模型开发，苹果与OpenAI法律纠纷升级，凸显AI安全与合规的重要性。",
-      "AI模型成本战加剧：Anthropic降低模型成本，OpenAI和Google等巨头加速产品迭代，AI应用商业化竞争白热化。",
-      "AI深入垂直行业：从医疗（ChatGPT Health）到农业（John Deere）再到创意设计（Google Pics），AI正加速渗透各行业应用。"
-    ],
-    "sourceCount": 14
   }
 ];
