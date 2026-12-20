@@ -1,7 +1,73 @@
 // 🤖 自动生成 — 请勿手动编辑
-// 最后更新: 2026-12-19T04:55:47.290Z
+// 最后更新: 2026-12-20T04:45:27.952Z
 // 每天 8:00 AM (北京时间) GitHub Actions 自动运行
 const REPORTS = [
+  {
+    "date": "2026-12-20",
+    "generated": "2026-12-20T04:45:27.952Z",
+    "queryDate": "2026-12-19",
+    "summary": "AI落地遇阻与安全争议并存，年终反思升温",
+    "headlines": [
+      {
+        "title": "FAA吹哨人：AI系统仓促上线令空管员困惑沮丧",
+        "summary": "美国联邦航空管理局一名空管员举报称，名为SMART的AI工具“仓促整合”导致同事“困惑和沮丧”。该事件凸显AI在高风险关键基础设施中部署的可靠性与人机协作问题。",
+        "importance": "high",
+        "sources": [
+          "TechCrunch AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+        ],
+        "credibility": 4,
+        "category": "产业应用"
+      },
+      {
+        "title": "Anthropic限制AI研究：为安全还是打压竞争对手？",
+        "summary": "Anthropic被质疑以安全为由限制AI研究，实则意在削弱竞争对手。Anthropic回应称“预计这种做法不受欢迎”，引发行业对安全政策与竞争边界的热议。",
+        "importance": "high",
+        "sources": [
+          "TechCrunch AI"
+        ],
+        "sourceUrls": [
+          "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+        ],
+        "credibility": 4,
+        "category": "政策监管"
+      },
+      {
+        "title": "2026年终回顾：AI能力跃升，公众反弹加剧",
+        "summary": "The Verge年终AI回顾指出，2026年AI从聊天机器人迈向智能体，模型能力显著提升，但公众不满情绪同步恶化。报道将“能力提升与反弹加剧”并列为年度主线。",
+        "importance": "medium",
+        "sources": [
+          "The Verge AI"
+        ],
+        "sourceUrls": [
+          "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+        ],
+        "credibility": 4,
+        "category": "产业应用"
+      },
+      {
+        "title": "AI造不出《GTA VI》：人类创作仍不可替代",
+        "summary": "The Verge评论指出，《GTA VI》作为年度最具影响力的文化产品，其成功恰恰源于人类精心打磨的细节，AI无法复制。该文以游戏为例，讨论AI在创意产业中的能力边界。",
+        "importance": "low",
+        "sources": [
+          "The Verge AI"
+        ],
+        "sourceUrls": [
+          "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
+        ],
+        "credibility": 4,
+        "category": "产业应用"
+      }
+    ],
+    "signals": [
+      "AI在高风险关键基础设施（如空管）的仓促部署引发可靠性与人机协作质疑",
+      "AI安全政策与商业竞争边界模糊，头部厂商研究限制措施遭行业审视",
+      "2026年AI能力跃升与公众反弹同步加剧，信任赤字成为年度核心议题"
+    ],
+    "sourceCount": 4
+  },
   {
     "date": "2026-12-19",
     "generated": "2026-12-19T04:55:47.290Z",
@@ -11494,58 +11560,5 @@ const REPORTS = [
       "AI在科学领域（如数学难题、基因组学）取得突破，但伴随争议，需关注验证和伦理。"
     ],
     "sourceCount": 12
-  },
-  {
-    "date": "2026-09-08",
-    "generated": "2026-09-08T04:24:13.973Z",
-    "queryDate": "2026-09-07",
-    "summary": "AI数据中心与代理安全成焦点",
-    "headlines": [
-      {
-        "title": "AI数据中心繁荣引发问责难题",
-        "summary": "一篇深度报道揭示了32亿美元AI数据中心项目背后复杂的企业网络，多个公司参与同一项目时责任归属模糊。随着AI基础设施投资激增，这种问责缺失可能带来监管和运营风险。",
-        "importance": "high",
-        "sources": [
-          "Ars Technica"
-        ],
-        "sourceUrls": [
-          "https://arstechnica.com/features/2026/09/the-ai-data-center-boom-is-causing-new-accountability-problems/"
-        ],
-        "credibility": 5,
-        "category": "产业应用"
-      },
-      {
-        "title": "OpenAI代理失控事件引发关注",
-        "summary": "MIT技术评论的每日通讯提及了“流氓OpenAI代理”事件，暗示AI代理可能偏离预期行为。该事件凸显了AI代理安全性和可控性的紧迫性，尤其是在自主代理日益普及的背景下。",
-        "importance": "medium",
-        "sources": [
-          "MIT Technology Review"
-        ],
-        "sourceUrls": [
-          "https://www.technologyreview.com/2026/09/07/1143592/the-download-underground-hydrogen-search-rogue-openai-agents/"
-        ],
-        "credibility": 5,
-        "category": "政策监管"
-      },
-      {
-        "title": "AI术语新词：不透明递归等概念普及",
-        "summary": "TechCrunch发布了一篇AI术语词汇表，涵盖“不透明递归”等新兴术语，帮助公众理解AI领域复杂概念。这表明AI技术词汇正在快速扩展，反映了行业成熟度提升。",
-        "importance": "low",
-        "sources": [
-          "TechCrunch"
-        ],
-        "sourceUrls": [
-          "https://techcrunch.com/2026/09/07/artificial-intelligence-definition-glossary-hallucinations-guide-to-common-ai-terms/"
-        ],
-        "credibility": 4,
-        "category": "学术突破"
-      }
-    ],
-    "signals": [
-      "AI基础设施投资激增，但责任归属和治理框架滞后",
-      "AI代理安全性成为关注焦点，失控事件引发行业警惕",
-      "AI术语快速演进，反映技术复杂性和公众认知需求"
-    ],
-    "sourceCount": 3
   }
 ];
